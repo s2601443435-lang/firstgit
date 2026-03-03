@@ -1,2 +1,1 @@
-# Git Pratice
-My name is Chengzi
+my name is Chengzi
